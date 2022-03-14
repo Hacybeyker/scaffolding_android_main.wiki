@@ -4,13 +4,14 @@
 ### Algunas de las configuracion previas son:
 * Kotlin DSL.
 * Estructura MVVM.
+* Configuracion de Github Actions.
+* Configuracion de NDK para agregar api_keys en el proyecto.
+* Configuracion de maven para obtener librerias publicas o privadas.
 * Soporte para SonarQube.
 * Soporte para Jacoco.
 * Modulos de inyeccion comunes para acceder a ws.
 * Archivo Dependencies como submodule.
 * BuildType configurado para 3 ambientes (release, wa, debug).
-* Configuracion de NDK para agregar api_keys en el proyecto.
-* Configuracion de maven para obtener librerias publicas o privadas.
 * Detekt para realizar el analisis de estrutura de codigo.
 * Ktlin para realizar el formato del codigo.
 * Ejemplo de test.
