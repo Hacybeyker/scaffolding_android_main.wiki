@@ -18,12 +18,12 @@
 
 ### Los pasos para hacer uso del repo son:
 * Paso1: Crear repositorio en Github de tipo template.
-* Paso2: Ubicarse en el proyecto y ejecutar: git submodule init/ git submodule update.
-* Paso3: Crear la rama develop git checkout -b develop.
+* Paso2: Ubicarse en el proyecto y ejecutar: `git submodule init` / `git submodule update`.
+* Paso3: Crear la rama develop `git checkout -b develop`.
 * Paso4: Abrir el proyecto en AndroidStudio.
-* Paso5: Cambiar la estructura de android a proyecto y modificar el nombre del package `app/src/java/com.hacybeyer.main` de acuerdo al proyecto.
+* Paso5: Cambiar la estructura de android a proyecto y modificar el nombre del package `app/src/main/java/com.hacybeyer.main` de acuerdo al proyecto.
 * Paso6: Modificar los archivos `ConfigureApp.kt` y `README.md` correspondientes al proyecto.
-* Paso7: Crear algun activity para refrescar los recursos con el nuevo package.
-* Paso8: Revisar los test y ejecutarlos para verificar que todo este ok.
-* Paso9: Realizar commit y subir el codigo.
-* Paso10: Realizar el desarrollo correspondiente.
+* Paso7: Cerrar el proyecto y volverlo abrir.
+* Paso8: Crear algun activity para refrescar los recursos con el nuevo package.
+* Paso9: Revisar los test y ejecutarlos para verificar que todo este ok.
+* Paso10: Realizar commit y subir el codigo y listo!.
