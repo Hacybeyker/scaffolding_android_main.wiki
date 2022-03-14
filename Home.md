@@ -1,6 +1,6 @@
 # Welcome to the scaffolding_android_main wiki!
 
-### Este repositorio tiene la finalidad de ser una base para proyectos a realizar, en si es algo muy parecido a lo que Android Studio genera cuando se crea un proyecto desde cero, el detalle con este repo es que brinda todas las configuraciones previas necesarias para poder enfocarse netamente en el desarrollo.
+### Este repositorio tiene la finalidad de ser una base para proyectos a realizar, en sí es algo muy parecido a lo que Android Studio genera cuando se crea un proyecto desde cero, el detalle con este repo es que brinda todas las configuraciones previas necesarias para poder enfocarse netamente en el desarrollo.
 ### Algunas de las configuracion previas son:
 * Kotlin DSL.
 * Estructura MVVM.
@@ -27,3 +27,5 @@
 * Paso8: Regresar a la vista tipo Android y crear algun activity para refrescar los recursos con el nuevo package.
 * Paso9: Revisar los test y ejecutarlos para verificar que todo este ok.
 * Paso10: Realizar commit, subir el codigo y listo!.
+
+Aquí comparto el [video](https://drive.google.com/file/d/1lxerBvRyyvEfvVgcugAiG01jiy85n-pW/view?usp=sharing).
