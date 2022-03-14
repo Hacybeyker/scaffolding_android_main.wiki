@@ -24,6 +24,6 @@
 * Paso5: Cambiar la estructura de android a proyecto y modificar el nombre del package `app/src/main/java/com.hacybeyer.main` de acuerdo al proyecto.
 * Paso6: Modificar los archivos `ConfigureApp.kt` y `README.md` correspondientes al proyecto.
 * Paso7: Cerrar el proyecto y volverlo abrir.
-* Paso8: Crear algun activity para refrescar los recursos con el nuevo package.
+* Paso8: Regresar a la vista tipo Android y crear algun activity para refrescar los recursos con el nuevo package.
 * Paso9: Revisar los test y ejecutarlos para verificar que todo este ok.
-* Paso10: Realizar commit y subir el codigo y listo!.
+* Paso10: Realizar commit, subir el codigo y listo!.
